@@ -24,7 +24,7 @@
 
 ## Objetivos
 
-Construir soluções que unam tecnologia, análise de dados e saúde.
+Construir soluções que unam tecnologia, análise de dados meio ambiente e saúde.
 
 ## Contato
 
