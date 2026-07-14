@@ -55,6 +55,15 @@ Develop innovative technology solutions that integrate programming, data analysi
 
 ---
 
+## 📊 GitHub Stats
+
+![Tatiane's GitHub stats](https://github-readme-stats.vercel.app/api?username=tatianebasilio26-ux&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tatianebasilio26-ux&layout=compact&theme=transparent)
+
+
+---
+
 ## 📫 Connect with me
 
 LinkedIn: ## Contato
