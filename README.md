@@ -1,16 +1,31 @@
-## Hi there 👋
+# Olá! Eu sou a Tatiane 👋
 
-<!--
-**tatianebasilio26-ux/tatianebasilio26-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+🔐 Foco em Cibersegurança
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Aprendendo Python
+
+📊 Power BI
+
+🌐 HTML • CSS • JavaScript
+
+🤖 Automação com n8n
+
+🩺 Também sou estudante de Fisioterapia e tenho formação em Ciências Biológicas e Gestão Financeira.
+
+## Atualmente estudando
+
+- Python
+- Cibersegurança
+- JavaScript
+- Power BI
+- Git e GitHub
+
+## Objetivos
+
+Construir soluções que unam tecnologia, análise de dados e saúde.
+
+## Contato
+
+LinkedIn: [linkedin.com/in/tatiane-basílio](https://www.linkedin.com/in/tatiane-basílio-096b9845)
