@@ -1,31 +1,62 @@
-# Olá! Eu sou a Tatiane 👋
+# 👋 Hi, I'm Tatiane Basílio!
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas
+💻 Systems Analysis and Development (ADS) Student  
+🔐 Cybersecurity Enthusiast  
+🐍 Python | 📊 Data Analytics | 🌐 HTML • CSS • JavaScript  
+🤖 n8n Automation  
+🧬 Biologist | 💰 Financial Management | 🩺 Physiotherapy Student  
 
-🔐 Foco em Cibersegurança
+---
 
-🐍 Aprendendo Python
+## 🚀 About Me
 
-📊 Power BI
+I have a multidisciplinary background in Biology, Financial Management, Physiotherapy, and Systems Analysis and Development.
 
-🌐 HTML • CSS • JavaScript
+I am passionate about technology, data analysis, cybersecurity, and creating solutions that connect innovation, healthcare, and real-world problems.
 
-🤖 Automação com n8n
+---
 
-🩺 Também sou estudante de Fisioterapia e tenho formação em Ciências Biológicas e Gestão Financeira.
+## 🛠️ Technologies & Tools
 
-## Atualmente estudando
+- 🐍 Python
+- 🌐 HTML, CSS, JavaScript
+- 📊 Power BI
+- 🤖 n8n Automation
+- 🗄️ SQL
+- 🔐 Cybersecurity
+- 🐙 Git & GitHub
 
-- Python
-- Cibersegurança
-- JavaScript
-- Power BI
-- Git e GitHub
+---
 
-## Objetivos
+## 📚 Currently Learning
 
-Construir soluções que unam tecnologia, análise de dados meio ambiente e saúde.
+- Cybersecurity
+- Python Programming
+- Data Analysis
+- APIs
+- Cloud Computing
+- Software Development
 
-## Contato
+---
+
+## 🎯 Goals
+
+Build technology solutions that combine programming, data, and healthcare.
+
+---
+
+## 📂 Featured Projects
+
+- 🩺 Injury Prevention App (TCC)
+- 📊 Power BI Dashboards
+- 🐍 Python Projects
+- 🔐 Cybersecurity Studies
+- 🤖 Automation Workflows
+
+---
+
+## 📫 Connect with me
+
+LinkedIn: ## Contato
 
 LinkedIn: [linkedin.com/in/tatiane-basílio](https://www.linkedin.com/in/tatiane-basílio-096b9845)
