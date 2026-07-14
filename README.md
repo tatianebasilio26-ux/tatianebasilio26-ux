@@ -41,7 +41,7 @@ I am passionate about technology, data analysis, cybersecurity, and creating sol
 
 ## 🎯 Goals
 
-Build technology solutions that combine programming, data, and healthcare.
+Build technology solutions that combine programming, data, meio ambiente and healthcare.
 
 ---
 
