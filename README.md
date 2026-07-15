@@ -63,8 +63,11 @@ Develop innovative technology solutions that integrate programming, data analysi
 
 
 ---
+## 🐍 GitHub Contribution Snake
 
+![Snake animation](https://raw.githubusercontent.com/tatianebasilio26-ux/output/output/github-contribution-grid-snake.svg)
 ## 📫 Connect with me
+---
 
 LinkedIn: ## Contato
 
